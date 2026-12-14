@@ -19,7 +19,7 @@
     "@stylexjs/stylex": "^0.19.2",
     "@stylexjs/unplugin": "^0.19.2",
     "@sveltejs/adapter-cloudflare": "^9.0.1",
-    "@sveltejs/kit": "^3.5.0",
+    "@sveltejs/kit": "^3.5.2",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@types/eslint": "^9.6.1",
     "@types/node": "^26.6.11",
