@@ -407,187 +407,187 @@
   {
     "year": 2017,
     "month": 2,
-    "riders": 5531002
+    "riders": 5485081
   },
   {
     "year": 2017,
     "month": 3,
-    "riders": 5607504
+    "riders": 5561642
   },
   {
     "year": 2017,
     "month": 4,
-    "riders": 5654683
+    "riders": 5608655
   },
   {
     "year": 2017,
     "month": 5,
-    "riders": 5827088
+    "riders": 5780436
   },
   {
     "year": 2017,
     "month": 6,
-    "riders": 5686250
+    "riders": 5639785
   },
   {
     "year": 2017,
     "month": 7,
-    "riders": 5311217
+    "riders": 5266890
   },
   {
     "year": 2017,
     "month": 8,
-    "riders": 5184778
+    "riders": 5140159
   },
   {
     "year": 2017,
     "month": 9,
-    "riders": 5709968
+    "riders": 5663157
   },
   {
     "year": 2017,
     "month": 10,
-    "riders": 5884585
+    "riders": 5836511
   },
   {
     "year": 2017,
     "month": 11,
-    "riders": 5708639
+    "riders": 5660618
   },
   {
     "year": 2017,
     "month": 12,
-    "riders": 5464109
+    "riders": 5417255
   },
   {
     "year": 2018,
     "month": 1,
-    "riders": 5219806
+    "riders": 5173746
   },
   {
     "year": 2018,
     "month": 2,
-    "riders": 5485001
+    "riders": 5437779
   },
   {
     "year": 2018,
     "month": 3,
-    "riders": 5391320
+    "riders": 5344878
   },
   {
     "year": 2018,
     "month": 4,
-    "riders": 5564652
+    "riders": 5518085
   },
   {
     "year": 2018,
     "month": 5,
-    "riders": 5737794
+    "riders": 5690083
   },
   {
     "year": 2018,
     "month": 6,
-    "riders": 5560424
+    "riders": 5513849
   },
   {
     "year": 2018,
     "month": 7,
-    "riders": 5218795
+    "riders": 5173773
   },
   {
     "year": 2018,
     "month": 8,
-    "riders": 5059502
+    "riders": 5014870
   },
   {
     "year": 2018,
     "month": 9,
-    "riders": 5527402
+    "riders": 5480250
   },
   {
     "year": 2018,
     "month": 10,
-    "riders": 5800187
+    "riders": 5752170
   },
   {
     "year": 2018,
     "month": 11,
-    "riders": 5595317
+    "riders": 5548467
   },
   {
     "year": 2018,
     "month": 12,
-    "riders": 5276298
+    "riders": 5230148
   },
   {
     "year": 2019,
     "month": 1,
-    "riders": 5279876
+    "riders": 5232813
   },
   {
     "year": 2019,
     "month": 2,
-    "riders": 5430145
+    "riders": 5383245
   },
   {
     "year": 2019,
     "month": 3,
-    "riders": 5572047
+    "riders": 5523710
   },
   {
     "year": 2019,
     "month": 4,
-    "riders": 5575961
+    "riders": 5528028
   },
   {
     "year": 2019,
     "month": 5,
-    "riders": 5714311
+    "riders": 5664697
   },
   {
     "year": 2019,
     "month": 6,
-    "riders": 5604662
+    "riders": 5555049
   },
   {
     "year": 2019,
     "month": 7,
-    "riders": 5267602
+    "riders": 5219853
   },
   {
     "year": 2019,
     "month": 8,
-    "riders": 5129885
+    "riders": 5082361
   },
   {
     "year": 2019,
     "month": 9,
-    "riders": 5775440
+    "riders": 5725100
   },
   {
     "year": 2019,
     "month": 10,
-    "riders": 5820728
+    "riders": 5769093
   },
   {
     "year": 2019,
     "month": 11,
-    "riders": 5682855
+    "riders": 5632300
   },
   {
     "year": 2019,
     "month": 12,
-    "riders": 5339036
+    "riders": 5290174
   },
   {
     "year": 2020,
     "month": 1,
-    "riders": 5381879
+    "riders": 5331407
   },
   {
     "year": 2020,
     "month": 2,
-    "riders": 5496779
+    "riders": 5445676
   },
   {
     "year": 2020,
@@ -988,5 +988,10 @@
     "year": 2026,
     "month": 10,
     "riders": 4473810
+  },
+  {
+    "year": 2026,
+    "month": 11,
+    "riders": 4185359
   }
 ]
