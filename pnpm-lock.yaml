@@ -81,8 +81,8 @@ importers:
         specifier: ^6.5.0
         version: 6.5.0(vega@6.4.3)
       vega-tooltip:
-        specifier: ^1.1.1
-        version: 1.1.1
+        specifier: ^2.0.1
+        version: 2.0.1
       vite:
         specifier: ^8.4.4
         version: 8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)
@@ -2067,8 +2067,8 @@ packages:
   vega-time@3.3.2:
     resolution: {integrity: sha512-rAOzx91ASwCXHjRFCrzsg4bVf7gAZ9uyUkGLgcNnj0172cjuJyCNjokf2krE+25bR5v8m0tfYmTQvMKRnaGmaw==}
 
-  vega-tooltip@1.1.1:
-    resolution: {integrity: sha512-slc09Cd+r4RECeHfIsoSTXUfCIJdX6rL0KtJz+fxgejdTAUQJ/eCGZIL83lWTpaY6kWH6ggs9vkK9YaYJWkyhQ==}
+  vega-tooltip@2.0.1:
+    resolution: {integrity: sha512-xvZdk9gJl8nixZinua8u5vLwavoAJHeOBD1OaP+dadyzTeK4MFZxglKObt5lBhv16NqYmtw0Z19ommxD0p/Z7Q==}
 
   vega-transforms@5.2.4:
     resolution: {integrity: sha512-k9ggw3XVrQe7AKyyt5FQbhsidrva6kDp1S9EqJCSvmM7pOZWaA5EZvmc3enRCBD89y2OZe1X7axXEu6Xmera3g==}
@@ -4147,8 +4147,9 @@ snapshots:
       d3-time: 3.1.1
       vega-util: 2.1.4
 
-  vega-tooltip@1.1.1:
+  vega-tooltip@2.0.1:
     dependencies:
+      vega-typings: 2.3.2
       vega-util: 2.1.4
 
   vega-transforms@5.2.4:

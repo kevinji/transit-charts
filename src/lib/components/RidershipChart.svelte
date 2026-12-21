@@ -14,7 +14,6 @@
   import { parse, View } from "vega";
   import { expressionInterpreter } from "vega-interpreter";
   import { Handler } from "vega-tooltip";
-  import "./vega-tooltip.css";
   import { DATASET, MAX_RIDERS_SIGNAL, type MonthlyRidership } from "#lib/ridership.js";
 
   interface Props {
@@ -37,7 +36,7 @@
       renderer: "svg",
       hover: true,
       expr: expressionInterpreter,
-      tooltip: new Handler({ disableDefaultStyle: true }).call,
+      tooltip: new Handler().call,
     });
     view = newView;
     return () => newView.finalize();

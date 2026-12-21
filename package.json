@@ -38,7 +38,7 @@
     "vega": "^6.4.3",
     "vega-interpreter": "^2.3.3",
     "vega-lite": "^6.5.0",
-    "vega-tooltip": "^1.1.1",
+    "vega-tooltip": "^2.0.1",
     "vite": "^8.4.4",
     "wrangler": "^4.176.0"
   },
