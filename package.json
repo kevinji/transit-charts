@@ -39,7 +39,7 @@
     "vega-interpreter": "^2.3.3",
     "vega-lite": "^6.5.0",
     "vega-tooltip": "^2.0.1",
-    "vite": "^8.4.5",
+    "vite": "^8.4.6",
     "wrangler": "^4.177.0"
   },
   "imports": {
