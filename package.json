@@ -36,7 +36,7 @@
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.77.0",
     "vega": "^6.4.3",
-    "vega-interpreter": "^2.3.3",
+    "vega-interpreter": "^2.3.5",
     "vega-lite": "^6.5.0",
     "vega-tooltip": "^2.0.1",
     "vite": "^8.4.5",
