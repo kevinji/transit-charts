@@ -12,6 +12,15 @@
       "use strict";
       window.dataLayer = window.dataLayer || [];
       function gtag() { dataLayer.push(arguments); }
+
+      const isGpcEnabled = navigator.globalPrivacyControl === true;
+      gtag("consent", "default", {
+        ad_storage: isGpcEnabled ? "denied" : "granted",
+        ad_user_data: isGpcEnabled ? "denied" : "granted",
+        ad_personalization: isGpcEnabled ? "denied" : "granted",
+        analytics_storage: "granted",
+      });
+
       gtag("js", new Date());
       gtag("config", "G-QEWRRLXXCS");
 

@@ -31,7 +31,7 @@ export default defineConfig({
           "script-src": [
             "self",
             // The inline analytics loader in app.html. Recompute this if the script changes.
-            "sha256-0htBJlWQi8OP2de/eousEdDQWRflfMcXAWupbejad6I=",
+            "sha256-ac09Gekv3Jz1jxr0JMTd9DqC5lGRiOdFLwd1pTSljqE=",
             "https://www.googletagmanager.com",
             "https://static.cloudflareinsights.com",
           ],
