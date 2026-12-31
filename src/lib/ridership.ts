@@ -165,12 +165,14 @@ export function monthlyRidershipSpec(): TopLevelSpec {
     transform: [{ calculate: "datetime(datum.year, datum.month - 1, 1)", as: "date" }],
     mark: { type: "bar", tooltip: true },
     encoding: {
+      // A fixed domain of all 12 months leaves empty columns for months without data, so every
+      // year has the same columns.
       x: {
-        field: "date",
-        timeUnit: "month",
+        field: "month",
         type: "ordinal",
         title: null,
-        axis: { labelAngle: 0 },
+        scale: { domain: Array.from({ length: 12 }, (_, i) => i + 1) },
+        axis: { labelAngle: 0, labelExpr: "timeFormat(datetime(2000, datum.value - 1, 1), '%b')" },
       },
       y: {
         field: "riders",
