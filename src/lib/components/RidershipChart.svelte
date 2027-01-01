@@ -11,7 +11,7 @@
 
 <script lang="ts">
   import { page } from "$app/state";
-  import { parse, View } from "vega";
+  import { parse, View } from "#lib/vega.js";
   import { expressionInterpreter } from "vega-interpreter";
   import { Handler } from "vega-tooltip";
   import { DATASET, MAX_RIDERS_SIGNAL, type MonthlyRidership } from "#lib/ridership.js";
